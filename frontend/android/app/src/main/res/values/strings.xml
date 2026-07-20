@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AuditArmor AI</string>
+    <string name="title_activity_main">AuditArmor AI</string>
+    <string name="package_name">com.freefile.itr</string>
+    <string name="custom_url_scheme">com.freefile.itr</string>
+</resources>
