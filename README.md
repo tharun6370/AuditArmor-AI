@@ -1,46 +1,35 @@
-# AuditArmor-AI
+# AuditArmor AI
 
-[![CI](https://github.com/tharun6370/AuditArmor-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/tharun6370/AuditArmor-AI/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Local--First%20AI%20Security-0F766E?style=flat-square)
+Privacy-first legal and financial document review concept. This repository describes a local-first architecture; `demo/` contains a browser-only, no-backend prototype.
 
-**AuditArmor-AI** is a privacy-first legal and financial audit automation platform designed for law firms, corporate compliance teams, and financial auditors. It runs entirely on local infrastructure so sensitive documents never leave your environment.
+## Live demo
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tharun6370/AuditArmor-AI)
 
-## Key Capabilities
+Connect GitHub and configure the publish directory as `demo` (no build command). Netlify provides the live URL after deployment.
 
-* **Local-First Privacy:** Designed to execute audit workflows on local infrastructure without sending confidential legal or financial records to external cloud APIs.
-* **Automated Compliance Checks:** Streamlines document review, vulnerability/risk flagging, and structured compliance reporting.
-* **CI/CD Ready:** Structured to support automated GitHub Actions verification checks on every push and pull request.
+## Demo
+- Paste text or upload a TXT / MD / CSV file.
+- Run heuristic checks for common contract-review patterns.
+- View risk levels, evidence excerpts, review notes and estimated source location.
+- Export findings as JSON.
+- All demo analysis runs locally in the browser; no API key is needed.
 
-## Tech Stack
-
-* **Core:** Python
-* **Domain:** AI Security · Legal & Financial Audit Automation
-* **Automation:** GitHub Actions CI/CD
-
-## Getting Started
-
+## Run locally
 ```bash
-# 1. Clone the repository
-git clone https://github.com/tharun6370/AuditArmor-AI.git
-cd AuditArmor-AI
-
-# 2. Create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-# 3. Install dependencies (if requirements.txt is present)
-pip install -r requirements.txt
+cd demo
+python -m http.server 8000
+# open http://localhost:8000
 ```
 
-## Contributing
+## Privacy and limitations
+This demo does not upload document text to a server. Findings are illustrative pattern matches, not legal opinions, not a complete compliance assessment, and not proof that a document is safe. Confidence values are heuristic placeholders, not calibrated model probabilities.
 
-Issues and pull requests are welcome. Please keep tests passing and verify that changes run cleanly through the local CI checks before opening a PR.
+## Planned architecture
+- Frontend: Streamlit or React
+- API: FastAPI
+- Local inference: Ollama / vLLM
+- Retrieval: Qdrant or Chroma
+- Parsing: PyMuPDF, OCR and structured extractors
+- Audit trail: document, page, element, finding and source lineage
 
-## Recommended Repo Topics
-
-`ai-security` · `audit-automation` · `compliance` · `legal-tech` · `fintech` · `privacy-first` · `python` · `local-first`
-
-## Author
-
-**Tharun M** — [GitHub](https://github.com/tharun6370) · [LinkedIn](https://linkedin.com/in/tharun6370) · [Email](mailto:tharun6370@gmail.com)
+Keep sensitive legal and financial records local. Never commit API keys, customer documents, or private audit data.
