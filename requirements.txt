@@ -1,0 +1,3 @@
+# Core engine uses Python standard library only (zero mandatory runtime dependencies).
+# Dev / CI dependencies:
+pytest>=8.0.0
