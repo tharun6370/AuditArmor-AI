@@ -3,9 +3,7 @@
 Privacy-first legal and financial document review concept. This repository describes a local-first architecture; `demo/` contains a browser-only, no-backend prototype.
 
 ## Live demo
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tharun6370/AuditArmor-AI)
-
-Connect GitHub and configure the publish directory as `demo` (no build command). Netlify provides the live URL after deployment.
+[![View the GitHub Pages demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563eb?style=for-the-badge)](https://tharun6370.github.io/AuditArmor-AI/)
 
 ## Demo
 - Paste text or upload a TXT / MD / CSV file.
